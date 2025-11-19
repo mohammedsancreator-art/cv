@@ -1,0 +1,19 @@
+img {
+    width: 300px; 
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* front family from chat gpt lol : */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  
+  line-height: 1.5;
+  background: #bfbfc2;
+  color: #2b0122;
+  margin-left:350px;
+  margin-right: 350px;
+}
